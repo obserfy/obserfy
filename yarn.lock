@@ -8514,12 +8514,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/date-fns@npm:2.6.0":
-  version: 2.6.0
-  resolution: "@types/date-fns@npm:2.6.0"
+"@types/date-fns@npm:2.6.3":
+  version: 2.6.3
+  resolution: "@types/date-fns@npm:2.6.3"
   dependencies:
     date-fns: "*"
-  checksum: 6839db1d12d6586cd572e8aa77efc2ea88fd6566b7902641cf3efe2e22518aff067df2ba433539a275a3ab1169612b54d007ddcc2800d846be4f7e629cd7bfb3
+  checksum: 7b9c1bc024680931274f6f2f08be160e841e5ba7bc1eba4bc95ab8f49faeb83c332ef1d76a5e0080278a03e5be6e2a3417cb7b1178af4b61023f8f7d1c4b9401
   languageName: node
   linkType: hard
 
@@ -32463,7 +32463,7 @@ resolve@^2.0.0-next.3:
     "@theme-ui/match-media": 0.16.0
     "@theme-ui/mdx": ^0.16.0
     "@types/body-scroll-lock": 3.1.0
-    "@types/date-fns": 2.6.0
+    "@types/date-fns": 2.6.3
     "@types/dompurify": 3.0.2
     "@types/faker": 6.6.8
     "@types/jest": 29.5.3
