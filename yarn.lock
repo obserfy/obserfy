@@ -8597,12 +8597,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/faker@npm:6.6.8":
-  version: 6.6.8
-  resolution: "@types/faker@npm:6.6.8"
+"@types/faker@npm:6.6.11":
+  version: 6.6.11
+  resolution: "@types/faker@npm:6.6.11"
   dependencies:
     faker: "*"
-  checksum: 21267dcb169acc9e424018d692c8eb60ff97c5d81d2c02de8f68f3a1f0397d7b7e28117c8b089760cb278ccb313c0d6c28b5a5673bcd56dc81a92e864f31f19d
+  checksum: 70f48fd05ca3344db4bcfb2602730f705ef8dfc01d11faf2233ee7efa2d074d4813bee4582965575b7149b517d46358f6dcb06ce1332ecf21b300a6fff08f522
   languageName: node
   linkType: hard
 
@@ -32465,7 +32465,7 @@ resolve@^2.0.0-next.3:
     "@types/body-scroll-lock": 3.1.0
     "@types/date-fns": 2.6.0
     "@types/dompurify": 3.0.2
-    "@types/faker": 6.6.8
+    "@types/faker": 6.6.11
     "@types/jest": 29.5.3
     "@types/node": 15.14.9
     "@types/query-string": 6.3.0
